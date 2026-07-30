@@ -1,0 +1,32 @@
+{
+  "name": "akash-mhatre-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Award-caliber portfolio for Akash Sudhir Mhatre — Full Stack Engineer (SaaS, Data Engineering, Cloud).",
+  "author": "Akash Sudhir Mhatre",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/martian-mono": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.18",
+    "three": "^0.170.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.11"
+  }
+}

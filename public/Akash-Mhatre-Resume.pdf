@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1720 >>
+stream
+0.02 0.031 0.086 rg 0 0 612 792 re f
+BT /F1 22 Tf 0.902 0.933 0.965 rg 70 760 Td (Akash Sudhir Mhatre) Tj ET
+BT /F1 12 Tf 0.22 0.74 0.97 rg 70 738 Td (Full Stack Engineer  |  Pune, India  |  akash.mhatre@incentius.com) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 700 Td (Software Development Engineer with 4+ years building enterprise SaaS,) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 684 Td (workflow automation, data lakehouses and cloud-native platforms end to end.) Tj ET
+BT /F1 14 Tf 0.902 0.933 0.965 rg 70 640 Td (Core Expertise) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 616 Td (Frontend: Vue 3, Quasar, Tailwind CSS, GSAP, Capacitor) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 600 Td (Backend: Python, Flask, Node.js, Django, REST, WebSockets) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 584 Td (Data: Databricks, Apache Spark, Spark SQL, Lakehouse, ETL, MDM) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 568 Td (Cloud/DevOps: AWS, Docker, Nginx, PM2, CI/CD, Linux) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 552 Td (Databases: PostgreSQL, MongoDB, Redis, MySQL) Tj ET
+BT /F1 14 Tf 0.902 0.933 0.965 rg 70 512 Td (Selected Projects) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 488 Td (Alzain SaaS - route planning, inventory & finance with a workflow engine.) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 472 Td (BlueMatter - healthcare data lakehouse \(Bronze/Silver/Gold\) on Databricks.) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 456 Td (Fanztar - web3 creator marketplace with NFT minting & rewards.) Tj ET
+BT /F1 11 Tf 0.62 0.69 0.78 rg 70 440 Td (Sensimarketing - high-volume email campaign platform.) Tj ET
+BT /F1 10 Tf 0.36 0.42 0.52 rg 70 90 Td (This is a placeholder resume. Replace public/Akash-Mhatre-Resume.pdf with your own.) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002013 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2083
+%%EOF
