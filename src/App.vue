@@ -7,6 +7,7 @@ import Preloader from '@/components/Preloader.vue'
 import ScrollProgress from '@/components/ScrollProgress.vue'
 import CursorGlow from '@/components/CursorGlow.vue'
 import NavBar from '@/components/NavBar.vue'
+import JourneyStage from '@/components/JourneyStage.vue'
 
 import HeroSection from '@/sections/HeroSection.vue'
 import AboutSection from '@/sections/AboutSection.vue'
@@ -37,8 +38,13 @@ const ready = ref(false)
   <CursorGlow />
   <NavBar :scroll-to="scrollTo" />
 
+  <!-- The persistent 3D journey: one character, walked through the whole page. -->
+  <JourneyStage />
+
   <main class="relative">
-    <!-- Global backdrop: flat ground with a faint dotted grain. -->
+    <!-- Global backdrop: flat ground with a faint dotted grain. Sits below the
+         journey layer (−10 vs −5), so it grounds the page for reduced-motion
+         visitors without ever covering the 3D world. -->
     <div class="pointer-events-none fixed inset-0 -z-10 bg-ground">
       <div class="absolute inset-0 bg-dots opacity-30" />
     </div>

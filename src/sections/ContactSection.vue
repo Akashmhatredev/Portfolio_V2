@@ -31,7 +31,7 @@ const links = [
       :factory="createContactScene"
       label="Drifting particle constellations"
     />
-    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground via-ground/40 to-ground" />
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground/85 via-ground/25 to-ground/85" />
 
     <div class="container-wide relative z-10">
       <div class="flex items-center gap-4">

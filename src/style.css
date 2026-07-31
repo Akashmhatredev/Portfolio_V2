@@ -34,8 +34,13 @@
     overflow: hidden;
   }
 
+  /* No background here on purpose. `html` already paints the same near-black,
+     and per CSS painting order a non-positioned body background would be drawn
+     *over* negative-z-index layers — which would bury the fixed journey stage
+     that lives at z-index −5. Keeping body transparent lets the 3D world show
+     through while html guarantees the page is never see-through. */
   body {
-    @apply bg-ground font-sans text-ink antialiased;
+    @apply font-sans text-ink antialiased;
     margin: 0;
     overflow-x: hidden;
   }

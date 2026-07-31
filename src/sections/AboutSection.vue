@@ -63,7 +63,7 @@ const ethos = ['Clarity first', 'Craft always', 'Built to scale', 'Owned end to 
           label="Animated network of technologies with pulsing connections"
         />
       </div>
-      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground via-ground/55 to-ground" />
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground/90 via-ground/35 to-ground/90" />
 
       <div class="container-wide relative z-10 py-24 md:py-32">
         <SectionHeading index="02" eyebrow="Practice" title="How I work." />

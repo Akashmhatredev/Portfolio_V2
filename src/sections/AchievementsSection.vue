@@ -5,7 +5,8 @@ import { achievements } from '@/data/content'
 </script>
 
 <template>
-  <section class="relative border-t border-line py-24 md:py-32">
+  <!-- id anchors this section to the journey's achievement-summit station. -->
+  <section id="achievements" class="relative border-t border-line py-24 md:py-32">
     <div class="pointer-events-none absolute inset-0 bg-dots opacity-30" />
 
     <div class="container-wide relative z-10">
