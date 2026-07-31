@@ -41,7 +41,7 @@ const caseFields = [
     <div class="absolute inset-0 opacity-60">
       <SceneCanvas :factory="createGalaxyScene" label="Orbiting field of featured projects" />
     </div>
-    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground via-ground/60 to-ground" />
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-ground/90 via-ground/35 to-ground/90" />
 
     <div class="container-wide relative z-10">
       <SectionHeading index="04" eyebrow="Selected work" title="Four platforms. Four hard problems.">

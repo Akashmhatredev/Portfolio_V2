@@ -35,6 +35,10 @@ export function useLenis({ reduced } = {}) {
     gsap.ticker.add(raf)
     gsap.ticker.lagSmoothing(0)
     instance._gsapRaf = raf
+
+    // Dev-only handle. Programmatic `window.scrollTo` fights the smoothing rig,
+    // so tooling needs the instance itself to place the page deterministically.
+    if (import.meta.env?.DEV) window.__lenis = instance
   })
 
   onBeforeUnmount(() => {

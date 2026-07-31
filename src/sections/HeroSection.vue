@@ -84,12 +84,19 @@ const RING = 2 * Math.PI * 15
       label="Interactive particle field — hold to trigger a blast"
     />
 
-    <!-- Legibility wash + vignette over the field -->
+    <!-- Legibility wash. Directional rather than radial: the headline needs the
+         field behind it knocked down, but a symmetric wash also buries the 3D
+         character on the right. This darkens the copy side and clears the
+         right third, then a soft vertical vignette ties the frame together. -->
     <div
       class="pointer-events-none absolute inset-0"
-      style="background: radial-gradient(115% 85% at 50% 45%, rgba(4,5,8,0.28), rgba(4,5,8,0.82) 78%)"
+      style="background: linear-gradient(100deg, rgba(4,5,8,0.86) 0%, rgba(4,5,8,0.72) 32%, rgba(4,5,8,0.34) 58%, rgba(4,5,8,0.04) 78%)"
     />
-    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-ground to-transparent" />
+    <div
+      class="pointer-events-none absolute inset-0"
+      style="background: radial-gradient(120% 100% at 50% 40%, transparent 45%, rgba(4,5,8,0.42) 100%)"
+    />
+    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-ground to-transparent" />
     <div class="pointer-events-none absolute inset-0 bg-grid opacity-40" />
 
     <!-- Top metadata strip -->
